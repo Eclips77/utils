@@ -15,7 +15,7 @@ class MiddlewareManager:
             return response
 
 def main() -> None:
-    from fastapi import FastAPI
+    # from fastapi import FastAPI
     import uvicorn
     app = FastAPI()
     mm = MiddlewareManager()

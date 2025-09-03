@@ -3,7 +3,6 @@
 
 A collection of 31 generic, production-ready Python classes organized by topic.
 Each module is **self-contained** with a `main()` so it can run independently.
-Docstrings are provided for every class and method.
 
 ## Topics
 - databases/ — MongoDB, SQL (SQLAlchemy), CRUD, Elasticsearch, Redis, Files, S3
