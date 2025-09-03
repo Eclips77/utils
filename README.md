@@ -137,8 +137,3 @@ Each module includes built-in metrics collection and performance monitoring. Acc
 - Prometheus endpoints (when enabled)
 - CloudWatch integration (AWS environments)
 - Custom metric collectors
-
-## 🤝 Contributing
-
-Please see [CONTRIBUTING.md](CONTRIBUTING.md) for development guidelines and coding standards.
-
